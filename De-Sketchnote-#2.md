@@ -1,1 +1,1 @@
-sketchnote 2
+![Weekly_Nerd_02](https://user-images.githubusercontent.com/57795294/114681890-de52bf80-9d0e-11eb-89d7-665e8364d974.png)
