@@ -2,6 +2,8 @@
 
 </br>
 
+---
+
 Ik zie graag verandering op het gebied van inclusiviteit, vooral binnen werkvelden waarin één groep de meerderheid heeft. Vaak vormen witte, heteroseksuele mannen van middelbare leeftijd deze groep van meerderheid. Dit is het geval in de development wereld, maar zo ook in bijvoorbeeld de Tweede Kamer, waardoor we rondom de verkiezingen volop het geluid #stemopeenvrouw hoorde. 
 
 Als we het hebben over inclusiviteit, vind ik evenwicht belangrijk – een goede verhouding tussen verschillende geslachten & etnische achtergronden. Bijvoorbeeld binnen een designbureau komen op deze manier al vanaf het begin van het proces verschillende soorten mensen met verschillende culturen in aanraking met het product. Deze mensen hebben door hun verschillende achtergronden allemaal een net iets andere kijk op de wereld en daardoor ook op het product dat er ontwikkelt wordt. Deze diverse groep met mensen kunnen zo direct in het product verwerken wat er in grote lijnen zou werken voor mensen met een zelfde achtergrond als zichzelf.
@@ -21,5 +23,7 @@ Het kan een zet in de goede richting zijn, maar ik ben bang dat we hierdoor het 
 
 </br>
 
-Conclusie: bekijken mensen eens los van hun genderidentiteit en baseer je keuzes op de persoon en niet op cijfers.
+---
+
+Conclusie: bekijk mensen eens los van hun genderidentiteit en baseer je keuzes op de persoon en niet op cijfers.
 
