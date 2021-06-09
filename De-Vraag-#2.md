@@ -19,5 +19,7 @@ Ik weet niet zo goed wat ik moet vinden van regels die er bijvoorbeeld voor zorg
 Aan de ene kant vind ik het goed, omdat er genoeg diversiteit binnen een bedrijf moet zijn. Aan de andere kant vind ik het niet goed, omdat je ook geen mensen die geen vrouw zijn moet gaan weigeren, puur omdat ze geen vrouw zijn - net zoals je geen vrouwen moet weigeren om het feit dat ze vrouw zijn.  
 Het kan een zet in de goede richting zijn, maar ik ben bang dat we hierdoor het probleem niet oplossen maar het alleen maar  verplaatsen. Hierdoor is de kans zeer aanwezig dat mensen nog steeds geweigerd gaan worden om hun genderidentiteit, omdat het percentage waar zij onder zouden vallen binnen het bedrijf al gehaald is. 
 
+</br>
 
+Conclusie: bekijken mensen eens los van hun genderidentiteit en baseer je keuzes op de persoon en niet op cijfers.
 
