@@ -1,4 +1,4 @@
-# :crown: Progressive Enhancement & why it's so great
+# 👑 Progressive Enhancement & why it's so great
 
 Progressive enhancement is a technique with which the main focus lies on the content and the structure of a website. By using progressive enhancement when building a website, we ensure that the website is accessible for everyone with every browser. It makes sure that people who use an older browser, which doesn't support CSS or JavaScript, can still use all the main functionalities on the website.
 
@@ -11,7 +11,7 @@ Usually, the first layer will be the HTML, the second the CSS and the last the J
 
 </br>
 
-## :open_file_folder: The layers
+## 📂 The layers
 
 ### 🔨  The functional layer
 *_The main functionalities_*
@@ -37,7 +37,7 @@ This most important functionality here, is that the suer needs to be able to fil
 
 ---
 
-### :sparkles: The usable layer
+### ✨ The usable layer
 *_The layout_*
 
 With this layer you're impoving the usability and the experience of your users. This layer should make our form a lot nicer to use. We're going to add some CSS. If our user has CSS turned off, the form won't look so nice - but they'll still be able to fill the form out just fine.
@@ -96,7 +96,7 @@ form button {
 
 ---
 
-### :rose: The pleasurable layer
+### 🌹 The pleasurable layer
 *_The extras_*
 
 This layer is the cherry on top. This layer makes for the best experience for our users. This could include saving what our users have filled out in the form in the local storage. By doing so, all our user's input will be saved, even if they accidentally reload the page. If our user has JavaScript turned off, this feature will be gone - but they'll still be able to fill the form out just fine.
@@ -160,7 +160,7 @@ const populateValues = () => {
 
 ---
 
-## :cake: Progressive enhancement can be viewed as a cake.
+## 🍰 Progressive enhancement can be viewed as a cake.
 
 ![progressive_enhancement_cake](https://user-images.githubusercontent.com/57795294/110634697-8aead000-81aa-11eb-96e5-23830ad017a5.png)
 
@@ -177,13 +177,13 @@ Without our frosting and decorations, our plain cake can still be eaten - but th
 
 ---
 
-## :monocle_face: Why it's so great
+## 🧐 Why it's so great
 
 Progressive enhancement is great, because you need to think about the most important features and functionalities of your product first. By doing so, you're creating a strudy foundation to start with. If one of your additional features doesn't work in a certain browser, you can always fall back to this strudy foundation you've created. You never know which one of your users is using which browser on which device, so making sure the most important functionalities are available to everyone makes your website usable for everyone.
 
 ---
 
-## :books: Sources
+## 📚 Sources
 
 - Dwyer, S. (2009, Arpil 22). Progressive Enhancement: What It Is, And How To Use It? [Smashing Magazine.](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 - Gustafson, A. (2008, October 7). Understanding Progressive Enhancement. [A List Apart.](https://alistapart.com/article/understandingprogressiveenhancement/)
