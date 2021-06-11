@@ -185,5 +185,5 @@ Progressive enhancement is great, because you need to think about the most impor
 ## Sources
 
 - Dwyer, S. (2009, Arpil 22). Progressive Enhancement: What It Is, And How To Use It? [Smashing Magazine.](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
-- Understanding Progressive Enhancement. (2008, October 7). [A List Apart.](https://alistapart.com/article/understandingprogressiveenhancement/)
+- Gustafson, A. (2008, October 7). Understanding Progressive Enhancement. [A List Apart.](https://alistapart.com/article/understandingprogressiveenhancement/)
 
