@@ -9,6 +9,10 @@ Progressive enhancement works with layers. These layers are:
 
 Usually, the first layer will be the HTML, the second the CSS and the last the JavaScript - but this doesn't have to be divided in this way. The first layer could also be, for example, a combination of HTML and CSS.
 
+</br>
+
+---
+
 ## Progressive enhancement can be viewed as a cake.
 
 ![progressive_enhancement_cake](https://user-images.githubusercontent.com/57795294/110634697-8aead000-81aa-11eb-96e5-23830ad017a5.png)
