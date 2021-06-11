@@ -13,7 +13,7 @@ Usually, the first layer will be the HTML, the second the CSS and the last the J
 
 ## :open_file_folder: The layers
 
-### :hammer: The functional layer
+### 🔨  The functional layer
 *_The main functionalities_*
 
 This layer needs to be available to everyone is every browser. You'll need to figure out what the is that you users are trying to achieve on your website (Gustafson, 2008). This could be to make sure they can fill out a form, which needs to be sent. You would start with your HTML, aka your content.
