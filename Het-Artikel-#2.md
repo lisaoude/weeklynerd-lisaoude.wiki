@@ -38,7 +38,7 @@ This most important functionality here, is that the suer needs to be able to fil
 ---
 
 ### The usable layer
-*_The layout_
+*_The layout_*
 
 With this layer you're impoving the usability and the experience of your users. This layer should make our form a lot nicer to use. We're going to add some CSS.
 
