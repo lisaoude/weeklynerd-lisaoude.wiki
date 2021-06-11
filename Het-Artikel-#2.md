@@ -40,7 +40,7 @@ This most important functionality here, is that the suer needs to be able to fil
 ### The usable layer
 *_The layout_*
 
-With this layer you're impoving the usability and the experience of your users. This layer should make our form a lot nicer to use. We're going to add some CSS.
+With this layer you're impoving the usability and the experience of your users. This layer should make our form a lot nicer to use. We're going to add some CSS. If our user has CSS turned off, the form won't look so nice - but they'll still be able to fill the form out just fine.
 
 
 ```
@@ -98,105 +98,62 @@ form button {
 ### The pleasurable layer
 *_The extras_*
 
-This layer is the cherry on top. This layer makes for the best experience for our users. This could include saving what our users have filled out in the form in the local storage. 
-
-Laag 3: Pleasurable laag ⚙️
-Dit is de laatste laag, de kers op de taart. Met deze laag heb je de beste ervaring en mis je niks. Als voorbeeld heb ik een script file aangemaakt met daarin code om de input value van het formulier in de local storage op te slaan. Dus zodra de gebruiker zijn/haar naam invult wordt dit meteen opgeslagen in de local storage. En als de gebruiker dan per ongeluk herlaad wordt het formulier netjes weer ingevuld met de voor- en achternaam wat net ervoor is opgeslagen. Als iemand geen script aan heeft staan, mist deze functie bij die gebruiker. Maar de hoofdfunctie is er nog.
+This layer is the cherry on top. This layer makes for the best experience for our users. This could include saving what our users have filled out in the form in the local storage. By doing so, all our user's input will be saved, even if they accidentally reload the page. If our user has JavaScript turned off, this feature will be gone - but they'll still be able to fill the form out just fine.
 
 ```
-const formInput = document.querySelectorAll('input');
+window.onload = () => {
 
-formInput.forEach(item => {
-      item.addEventListener('change', function addLS(){
-          const key = this.name;
-          const value = this.value;
-          localStorage.setItem(`${key}`, `${value}`);
-      });
+  // show localStorage in input fields
+  populateValues();
+
+  // select all buttons 
+  const buttons = document.querySelectorAll('button');
+
+  // for each button, listen to on click event
+  // and execute function
+  buttons.forEach(button => {
+    button.onclick = onButtonClick;
   })
+};
 
- window.addEventListener('load', function getItems() {
 
-      const voornaam = localStorage.getItem("voornaam");
-      const achternaam = localStorage.getItem("achternaam");
-      const Vnaam = document.querySelector(`input[name=voornaam]`);
-      const Anaam = document.querySelector(`input[name=achternaam]`);
-  
-      if(voornaam === null){
-             // do nothing
-      } else{
-          Vnaam.value = `${voornaam}`;
-      }
+// function to set items in to localStorage (with button click above)
+const onButtonClick = (event) => {
 
-      if(achternaam === null){
-          // do nothing
-      } else{
-         Anaam.value = `${achternaam}`;
-      }
-   })
+  // select the clicked button
+  const button = event.currentTarget;
+
+  // select the form in which that button is located
+  const form = button.parentElement;
+
+  // select all input fields inside that form
+  const inputs = form.querySelectorAll('input');
+
+  inputs.forEach(input => {
+
+    // if there's a value, then put it in localStorage
+    if (input.name)
+      localStorage.setItem(input.name, input.value);
+  })
+};
+
+
+// fill input fiels with values (if they are in localStorage)
+const populateValues = () => {
+
+  // select all input fields on the page
+  const inputs = document.querySelectorAll('input');
+
+  inputs.forEach(input => {
+
+    // get the localStorage values
+    const item = localStorage.getItem(input.name)
+
+    // if there's an item, put it in the input field 
+    if (item) input.value = item;
+  })
+};
 ```
-
-Met het voorbeeld van een formulier is kort uitgelegd hoe de 3 lagen werken en hoe je dit dan zou kunnen opbouwen. Door te werken met lagen val je terug op de vorige laag als een gebruiker bepaalde functies uit heeft staan.
-
-Feature detection 🔍
-Feature detection is een methode om te checken of een browser bepaalde stukken code ondersteunt of niet. En andere code zou kunnen runnen als het stukje code niet wordt ondersteunt (Mozilla, 2021a). Er zijn een aantal dingen die je kunt doen om te checken of een browser het ondersteunt of niet. In javascript kan dat simpelweg met een if else statement of een kleine test. Bijvoorbeeld bij de 3de laag hierboven met de local storage kan je door middel van een test checken of een gebruiker cookies uit heeft staan of een browser heeft die cookies niet toestaat. Als cookies uit staan werkt de local storage niet.
-
-Door het volgende stukje code in je javascript bestand te plaatsen kun je testen of de browser local storage ondersteunt:
-
-  function localStorageDetection(){
-     const test = 'test';
-     try {
-         localStorage.setItem(test, test);
-         localStorage.removeItem(test);
-         return true;
-     } catch(e) {
-         return false;
-     }
-  }
-  if(localStorageDetection() === true){
-         // code om localstorage te gebruiken
-     } else {
-         //niks doen
-     }
-Ik vond deze test van de local storage via deze stackoverflow pagina, https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available.
-
-Door middel van een kleine test om een item toe te voegen aan de local storage kan het script zien of het lukt of niet.Als de functie localStorageDetection false is gebeurt er niks en is de test dus false. Als er wel local storage is ondersteunt geeft de functie true terug en kan daarna in de if statement de code uitgevoerd worden met local storage.
-
-Je kunt feature detection ook gebruiken binnen CSS met @support. Met @support kun je aangeven voor welke CSS functie je wilt checken of het support wordt via de browser en binnen dat stukje kan je dan die CSS functie gebruiken en als het niet wordt ondersteunt gebruik je een ander stukje CSS code (Mozilla, 2021b):
-
-  @support (position: sticky) {
-
-   nav{
-      position: sticky;
-          top: 0;
-       }
-   }
-als position: sticky niet wordt ondersteunt:
-
-  @support not (position: sticky) {
-
-   nav{
-      position: fixed;
-          top: 0;
-       }
-   }
-Met feature detection kan je dus testen of een bepaald block code ondersteunt wordt of niet, dat kan binnen CSS en Javascript. HTML hoort op alle browsers te werken.
-
-Met dit artikel hoop ik je genoeg geïnformeerd te hebben over het opbouwen in lagen van een website en te testen of verschillende functies werken. Hierdoor kunnen alle gebruikers sowieso de belangrijkste functies binnen jouw website doen.
-
-Bronnenlijst:
-Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
-Joe (2013, 7 mei). Check if localStorage is available. Stack Overflow. https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available
-Modernizr. (2018, 28 juli). Modernizr/Modernizr. GitHub. https://github.com/Modernizr/Modernizr/blob/master/feature-detects/storage/localstorage.js
-Mozilla. (2021, 27 april). Implementing feature detection - Learn web development | MDN. https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Feature_detection
-Mozilla. (2021b, mei 8). @supports - CSS: Cascading Style Sheets | MDN. https://developer.mozilla.org/en-US/docs/Web/CSS/@supports
-Understanding Progressive Enhancement. (2008, 7 oktober). A List Apart. https://alistapart.com/article/understandingprogressiveenhancement/
-Wikipedia contributors. (2021b, juni 3). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
-
-
-
-
-
----
 
 </br>
 
@@ -212,6 +169,7 @@ Next up, we add the frosting. This layer improves the appearance and flavor of o
 
 Lastly, we add the decorations to our cake. The decorations make for the best user experience: a real piece of cake. We can view these decorations as our JavaScript.
 
+
 Without our frosting and decorations, our plain cake can still be eaten - but the additional layers improve the user experience. This is progressive enhancement.
 
 </br>
@@ -221,4 +179,11 @@ Without our frosting and decorations, our plain cake can still be eaten - but th
 ## Why it's so great
 
 Progressive enhancement is great, because you need to think about the most important features and functionalities of your product first. By doing so, you're creating a strudy foundation to start with. If one of your additional features doesn't work in a certain browser, you can always fall back to this strudy foundation you've created. You never know which one of your users is using which browser on which device, so making sure the most important functionalities are available to everyone makes your website usable for everyone.
+
+---
+
+## Sources
+
+- Dwyer, S. (2009, Arpil 22). Progressive Enhancement: What It Is, And How To Use It? [Smashing Magazine.](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+- Understanding Progressive Enhancement. (2008, October 7). [A List Apart.](https://alistapart.com/article/understandingprogressiveenhancement/)
 
