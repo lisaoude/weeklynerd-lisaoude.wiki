@@ -23,14 +23,14 @@ This most important functionality here, is that the suer needs to be able to fil
 
 ```
 <form action="/" method=”post”>
-   <label for="name">Name:</label>
-   <input type="text" id="name" name="name" placeholder="Name..">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" placeholder="Jane">
 
-   <label for="surname">Surname:</label>	
-   <input type="text" id="surname" name="surname" placeholder="Surname..">
+  <label for="surname">Surname</label>
+  <input type="text" id="surname" name="surname" placeholder="Doe">
 
-   <button type="submit">Submit</button>
- </form>
+  <button type="submit">Submit</button>
+</form>
 ```
 
 **image here**
@@ -45,37 +45,50 @@ With this layer you're impoving the usability and the experience of your users. 
 
 ```
 * { 
-font-family: 'Poppins', sans-serif; 
+  font-family: 'Nunito', sans-serif; 
+  color: #3D3D3D;
 }
 
-form { 
-margin: auto; 
-display: flex; 
-flex-direction: column; 
-width: 250px; 
-margin-top: 250px; 
-background-color: antiquewhite; 
-padding: 3em; 
-border-radius: 10px; 
-border: dashed rgb(178, 177, 177) 2px; 
+form {
+  margin: 0 auto; 
+  display: flex; 
+  flex-direction: column; 
+  width: 250px; 
+  margin-top: 250px; 
+  background-color: #BDE3F9;
+  padding: 3em; 
+  border-radius: 10px; 
 }
 
-form input { 
-display: block; 
-margin-bottom: 10px; 
-border: black solid 1px; 
-border-radius: 5px; 
-padding: 5px; 
-font-weight: 300;
+form label {
+  font-size: 1.1rem;
+  line-height: 1.5rem;
 }
 
-form button 
-{ font-weight: 700; 
-padding: .5em 2em; 
-border: none; 
-background-color: coral; 
-border-radius: 5px; 
-box-shadow: 2px 2px 0px rgb(227, 227, 227); 
+form input {
+  width: auto;
+  height: 1.5rem;
+  border-radius: 10px; 
+  border: #97D9FF solid 0.5px; 
+  box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.15);
+  padding: 10px; 
+  margin-bottom: 15px; 
+}
+
+form input::placeholder {
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+form button {
+  width: auto;
+  height: 2.75rem;
+  font-size: 1.1rem;
+  border: none; 
+  background-color: #46A6DE;
+  border-radius: 10px; 
+  box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.15);
+  margin-top: 1rem;
 }
 ```
 **image here**
