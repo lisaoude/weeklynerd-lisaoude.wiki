@@ -1,4 +1,4 @@
-# :crown: Progressive Enhancement & why it's so great
+# :crown: Progressive Enhancement & why it's so great :crown:
 
 Progressive enhancement is a technique with which the main focus lies on the content and the structure of a website. By using progressive enhancement when building a website, we ensure that the website is accessible for everyone with every browser. It makes sure that people who use an older browser, which doesn't support CSS or JavaScript, can still use all the main functionalities on the website.
 
