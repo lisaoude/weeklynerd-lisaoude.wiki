@@ -4,7 +4,7 @@
 
 ---
 
-## Web App From Scratch
+## 🔵 Web App From Scratch
 Het allereerste van van de minor, en wat had ik direct een spijt waar ik aan begonnen was. Voor m'n gevoel wist iedereen precies wat hij aan het doen was, terwijl ik het al zwaar had met het ophalen van gifjes uit een API. Ik vond WAFS een werkelijk drama - niet zo zeer om het vak zelf, maar omdat ik het echt zwaar had met weer in de code te komen na een langere tijd geen regel code te hebben getypt.  
 
 </br>
@@ -21,9 +21,11 @@ Last but not least: bij WAFS heb ik voor het eerst een echte `README.md` geschre
 
 </br>
 
+[Bekijk mijn eindproduct van WAFS hier 😄](https://github.com/lisaoude/Gifinder)
+
 ---
 
-## CSS to the Rescue
+## 🔮 CSS to the Rescue
 Dit vak was echt mijn redder in nood om te hebben naast WAFS (wow letterlijk CSS to the Rescue, zo leuk jongens). Alle JavaScript bij WAFS kon ik heerlijk vergeten en achter me laten als ik ging _CSSen_ voor CSS to the Rescue. 
 
 </br>
@@ -40,9 +42,11 @@ Oh, en niet te vergeten: custom properties! Ook nog nooit mee gewerkt voor dit v
 
 </br>
 
+[Bekijk mijn CSS creatie hier ✨](https://github.com/lisaoude/css-to-the-rescue-2021)
+
 ---
 
-## Progressive Web App
+## 💻 Progressive Web App
 Ik heb bij PWA mijn eerste PWA ooit gemaakt!
 
 </br>
@@ -59,9 +63,11 @@ Ook heb ik bij PWA voor het eerst gewerkt met `node.js` en daarbij ook de packag
 
 </br>
 
+[Bekijk mijn eerste PWA hier 😃](https://github.com/lisaoude/gifinder-pwa)
+
 ---
 
-## Browser Technologies
+## 🌐 Browser Technologies
 Bij BT heb ik voor het eerst gewerkt vanuit progressive enhancement, waardoor ik ook voor het eerst een HTML-only navigatie heb gemaakt voor mijn applicatie. 
 
 </br>
@@ -78,9 +84,11 @@ Verder heb ik bij BT voor het eerst intensief mijn product getest in verschillen
 
 </br>
 
+[Bekijk mijn BT eindproduct hier 📝](https://github.com/lisaoude/wdd-enquete)
+
 ---
 
-## Real-Time Web
+## 🎪 Real-Time Web
 Een heel leuk, maar ook lastig vak. Vooral heel leuk als dingen werken zoals ik had bedacht - dat deed het niet zo vaak. Maar hallo, ik heb wel gewoon een spel gemaakt!!
 
 </br>
@@ -93,9 +101,11 @@ Om alles werkend te krijgen heb ik gewerkt met de npm package `socket.io` en hie
 
 </br>
 
+[Bekijk en speel Artist Guesser! 👩🏼‍🎨](https://github.com/lisaoude/artist-guesser)
+
 ---
 
-## Human Centred Design
+## 👨🏼 Human Centred Design
 Dit vak was samen met CSSttR absoluut mijn favoriete vak - iets tailormade maken voor een écht mens.. !!! 
 
 </br>
@@ -105,6 +115,10 @@ Ik heb bij dit vak gewerkt met JavaScript speechSynthesis om zo de screenreader 
 </br>
 
 Ik moest tijdens dit project ervoor zorgen dat alles dat op het scherm te zien is er puur is als ondersteuning en compleet weg zou moeten kunnen vallen, terwijl het product nog geheel bruikbaar blijft. Ik vond dit in het begin heel lastig, omdat ik zo visueel ben ingesteld, maar toen ik er eenmaal lekker in zat ging het ontzettend goed!
+
+</br>
+
+[Je vindt mijn Screenreader 2.0 voor Roger hier! 😄](https://github.com/lisaoude/human-centered-design-2021)
 
 ---
 
