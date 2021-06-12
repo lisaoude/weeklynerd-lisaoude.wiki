@@ -42,8 +42,6 @@ His struggle with the screen reader caught my attention more and more every week
 
 ---
 
-</br>
-
 ## 💡 The solution
 There isn't one clear solution that suits all blind people at the moment. There are different types of screen reader, but none work perfectly just yet.  
 
@@ -57,6 +55,8 @@ My solution is tailor-made to fit Roger's needs:
 - Because Roger can still see something with his left eye, it's great if all content is on the left side of the screen. This way he can fully focus on the left.
 
 </br>
+
+---
 
 ## ⛔ Ignoring Conventions
 During the progress of making this screen reader 2.0, I absolutely ignored all the rules that we know about contrasting colours, font sizes, placement on screens - everything!
