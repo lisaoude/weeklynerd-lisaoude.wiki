@@ -21,7 +21,7 @@ This layer needs to be available to everyone is every browser. You'll need to fi
 This most important functionality here, is that the suer needs to be able to fill out their name and send it to the server. 
 
 
-```
+```html
 <form action="/" method=”post”>
   <label for="name">Name</label>
   <input type="text" id="name" name="name" placeholder="Jane">
@@ -43,7 +43,7 @@ This most important functionality here, is that the suer needs to be able to fil
 With this layer you're impoving the usability and the experience of your users. This layer should make our form a lot nicer to use. We're going to add some CSS. If our user has CSS turned off, the form won't look so nice - but they'll still be able to fill the form out just fine.
 
 
-```
+```css
 * { 
   font-family: 'Nunito', sans-serif; 
   color: #3D3D3D;
@@ -101,7 +101,7 @@ form button {
 
 This layer is the cherry on top. This layer makes for the best experience for our users. This could include saving what our users have filled out in the form in the local storage. By doing so, all our user's input will be saved, even if they accidentally reload the page. If our user has JavaScript turned off, this feature will be gone - but they'll still be able to fill the form out just fine.
 
-```
+```js
 window.onload = () => {
 
   // show localStorage in input fields
