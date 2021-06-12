@@ -36,7 +36,7 @@ To see Roger struggle so much with my tests every week - because of that horribl
 
 </br>
 
-His struggle with the screen reader caught my attention more and more every week. The problem definitely wasn't Roger, who can no longer do his job because his eyes, but the technology that's letting him down. The technology is the problem here and the problem I'm going to solve.
+His struggle with the screen reader caught my attention more and more every week. The problem definitely wasn't Roger, who can no longer do his job because his eyes, but the technology that's letting him down. The technology was the problem here and the problem I'm was determined to solve.
 
 </br>
 
@@ -49,7 +49,7 @@ There isn't one clear solution that suits all blind people at the moment. There 
 
 </br>
 
-My solution is tailormade to fit Roger's needs:
+My solution is tailor made to fit Roger's needs:
 
 - Because Roger can't see very well or very much anymore, he relies quitely heavily on text being read to him.  
 - Roger doesn't use his mouse that often, and would like to not have to use it at all anymore in the near future. Instead, he uses his keyboard to navigate through websites.  
