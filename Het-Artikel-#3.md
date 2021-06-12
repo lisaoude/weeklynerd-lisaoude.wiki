@@ -2,11 +2,11 @@
 
 ---
 
-For one of the courses I followed during my minor [Web Design & Development](https://github.com/cmda-minor-web), I was challenged to make a tailor made solution for someone who is slowly becoming blind. For this project I made a product, exclusively for this one person.
+For one of the courses I followed during my minor [Web Design & Development](https://github.com/cmda-minor-web), I was challenged to make a tailor-made solution for someone who is slowly becoming blind. For this project I made a product, exclusively for this one person.
 
 </br>
 
-This amazing man, who sadly is becoming blind, is Roger (pronounced as: ro-shae). Roger is 54 years old, loves running, sculpting, reading and listening to music. Up until march of 2021, Roger worked as an Advisor in Sustainable Energy at the Netherlands Enterprise Agency.
+This amazing man, who sadly is becoming blind, is Roger (pronounced as: ro-shae). Roger is 54 years old, loves running, sculpting, reading and listening to music. Up until March of 2021, Roger worked as an Advisor in Sustainable Energy at the Netherlands Enterprise Agency.
 
 </br>
 
@@ -36,7 +36,7 @@ To see Roger struggle so much with my tests every week - because of that horribl
 
 </br>
 
-His struggle with the screen reader caught my attention more and more every week. The problem definitely wasn't Roger, who can no longer do his job because his eyes, but the technology that's letting him down. The technology was the problem here and the problem I'm was determined to solve.
+His struggle with the screen reader caught my attention more and more every week. The problem definitely wasn't Roger, who can no longer do his job because his eyes, but the technology that's letting him down. The technology was the problem here and the problem I was determined to solve.
 
 </br>
 
@@ -49,10 +49,10 @@ There isn't one clear solution that suits all blind people at the moment. There 
 
 </br>
 
-My solution is tailor made to fit Roger's needs:
+My solution is tailor-made to fit Roger's needs:
 
-- Because Roger can't see very well or very much anymore, he relies quitely heavily on text being read to him.  
-- Roger doesn't use his mouse that often, and would like to not have to use it at all anymore in the near future. Instead, he uses his keyboard to navigate through websites.  
+- Because Roger can't see very well or very much anymore, he relies quite heavily on text being read to him.  
+- Roger doesn't use his mouse that often and would like to not have to use it at all anymore in the near future. Instead, he uses his keyboard to navigate through websites.  
 - Roger also loves dark modes, because anything on a white or light background is too bright and hurts his eyes. 
 - Because Roger can still see something with his left eye, it's great if all content is on the left side of the screen. This way he can fully focus on the left.
 
