@@ -28,7 +28,7 @@ When navigating the web, Roger uses a screen reader. When he first started using
 
 ## 🔥💻💬🔥 The screen reader hell
 
-If I've learned anything during the process of working with Roger, it's that **screen readers are terrible things that never really do what you want **. Sure, it's great that they exist, but the way they work is still a mystery to me to this day. Sometimes it reads only this sentence, then only that one - all on the same page. I can even get _lost_ on a page when using the screen reader, and I can still see the page.
+If I've learned anything during the process of working with Roger, it's that **screen readers are terrible things that never really do what you want**. Sure, it's great that they exist, but the way they work is still a mystery to me to this day. Sometimes it reads only this sentence, then only that one - all on the same page. I can even get _lost_ on a page when using the screen reader, and I can still see the page.
 
 </br>
 
