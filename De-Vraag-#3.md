@@ -22,6 +22,19 @@ Last but not least: bij WAFS heb ik voor het eerst een echte `README.md` geschre
 </br>
 
 ## CSS to the Rescue
+Dit vak was echt mijn redder in nood om te hebben naast WAFS (wow letterlijk CSS to the Rescue, zo leuk jongens). Alle JavaScript bij WAFS kon ik heerlijk vergeten en achter me laten als ik ging _CSSen_ voor CSS to the Rescue. 
+
+</br>
+
+Voor CSSttR heb ik voor het eerste een website responsive gemaakt zonder media queries en heb ik gewerkt met `prefers-color-scheme`. Ook heb ik voor het eerste gewerkt met SVG's in code en deze toegepast in shapes, maskes en filters.
+
+</br>
+
+Het allerleukste aan dit vak vond ik het maken van de vormpjes die ik heb gebruiker. M'n gebakken eitjes, pannetjes, messen.. Ik heb geleerd hoe ik deze überhaupt kon gaan maken en ik heb geleerd dat je met een combinatie van een radial & conic gradient een soort 3D feel kunt geven aan je vormpjes. Zo leuk.
+
+</br>
+
+Oh, en niet te vergeten: custom properties! Ook nog nooit mee gewerkt voor dit vak, ook super leuk en voor handig. En animaties, ook helemaal vergeten dat ik die nog nooit eerder echt had gemaakt voordat ik dit vak ging volgen! Zoveel geleerd, zo leuk ook allemaal.
 
 </br>
 
