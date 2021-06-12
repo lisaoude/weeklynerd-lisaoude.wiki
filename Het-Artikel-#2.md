@@ -4,7 +4,7 @@
 Z-index is a nice trick to place an element above or below another element on the page. It tells an element on what layer on the page they should 'live'. An element with a z-index of 3 will therefore be placed 'on top' of an element with a z-index of 2 or lower. Z-index is commonly used in folded-out hamburger menus and navigation bar.
 
 ## The z-index hell
-![z-index](https://user-images.githubusercontent.com/57795294/121777414-32a0e100-cb92-11eb-9753-d0d5b8a7bd14.png)
+![z-index](https://user-images.githubusercontent.com/57795294/121777476-94f9e180-cb92-11eb-984f-ab668320297c.png)
 
 The problem of z-index
 Z-index is widely used, but that also immediately causes many problems. When you have many elements that contain a z-index, a project can quickly become cluttered. If you then want to add an element, it becomes a guess for a suitable z-index, because it should, for example, be placed below the navigation but above that beautiful image of which you no longer know the z-index. This problem can be easily addressed, making your code clearer, and also very easy to modify.
