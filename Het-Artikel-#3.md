@@ -1,4 +1,4 @@
-# Being blind on the web
+# 🌐 Being blind on the web
 
 ---
 
