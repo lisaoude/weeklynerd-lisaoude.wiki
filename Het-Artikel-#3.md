@@ -2,7 +2,7 @@
 
 ---
 
-For one of the courses I followed during my minor [Web Design & Development](https://github.com/cmda-minor-web), I was challenged to make a tailor made solution for someone who is slowly becoming blind.  
+For one of the courses I followed during my minor [Web Design & Development](https://github.com/cmda-minor-web), I was challenged to make a tailor made solution for someone who is slowly becoming blind. For this project I made a product, exclusively for this one person.
 
 </br>
 
@@ -20,9 +20,7 @@ Below you can see how macular degeneration manifests itself for Roger.
 ---
 
 ## 🌐 How does Roger navigate the web?
-
-
-
+When navigating the web, Roger uses a screen reader. When he first started using them, he knew nothing about them. Over time he learned how to use it, and mainly worked with the magnification feature on his screen reader to be able to still see as much as possible. But screen readers.. man do they suck.
 
 </br>
 
@@ -30,7 +28,7 @@ Below you can see how macular degeneration manifests itself for Roger.
 
 ## 🔥💻💬🔥 The screen reader hell
 
-If I've learned anything during the process of working with Roger, it's that **screenreaders are terrible things that never really do what you want **. Sure, it's great that they exist, but the way they work is still a mystery to me to this day. Sometimes it reads only this sentence, then only that one - all on the same page. I can even get _lost_ on a page when using the screen reader, and I can still see the page.
+If I've learned anything during the process of working with Roger, it's that **screen readers are terrible things that never really do what you want **. Sure, it's great that they exist, but the way they work is still a mystery to me to this day. Sometimes it reads only this sentence, then only that one - all on the same page. I can even get _lost_ on a page when using the screen reader, and I can still see the page.
 
 </br>
 
@@ -47,7 +45,7 @@ His struggle with the screen reader caught my attention more and more every week
 </br>
 
 ## 💡 The solution
-There isn't one clear solution that suits all blind people at the moment. There are different types of screenreader, but none work perfectly just yet.  
+There isn't one clear solution that suits all blind people at the moment. There are different types of screen reader, but none work perfectly just yet.  
 
 </br>
 
