@@ -105,7 +105,7 @@ Om alles werkend te krijgen heb ik gewerkt met de npm package `socket.io` en hie
 
 ---
 
-## 👨🏼 Human Centred Design
+## 🧑🏼 Human Centred Design
 Dit vak was samen met CSSttR absoluut mijn favoriete vak - iets tailormade maken voor een écht mens.. !!! 
 
 </br>
