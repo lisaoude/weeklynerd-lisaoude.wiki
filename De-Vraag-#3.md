@@ -43,28 +43,68 @@ Oh, en niet te vergeten: custom properties! Ook nog nooit mee gewerkt voor dit v
 ---
 
 ## Progressive Web App
-Ik heb tijdens PWA voor het eerst geleerd dat er zoiets bestond als een server - jaja, ho even: ik wist wel dat servers een ding waren, maar wat voor ding geen idee. Gewoon een vaag concept dat bestond en ik verder lekker niks mee te maken had. Maar je kunt dus zelf code schrijven die dan op je eigen server draait?? Heel heftig, geen idee van gehad.
+Ik heb bij PWA mijn eerste PWA ooit gemaakt!
+
+</br>
+
+Ik heb tijdens PWA voor het eerst geleerd dat er zoiets bestond als een server - jaja, ho even: ik wist wel dat servers een ding waren, maar wat voor ding geen idee. Gewoon een vaag concept dat bestond en ik verder lekker niks mee te maken had. Maar je kunt dus zelf code schrijven die dan op je eigen server draait?? Heel heftig, geen idee van gehad. Wel leuk als je het eenmaal onder de knie hebt! Ik vind serverside dingen dus vaak duidelijker dan clientside dingen, ook weer typisch iets voor mij.
+
+</br>
+
+Bij PWA heb ik ook geleerd over serviceworkers, een manifest file en al die andere dingen die nodig zijn om een web app downloadbaar te kunnen maken. OOk heb ik hier voor het eerst geleerd over pagina's cachen en offline pagina's.
+
+</br>
+
+Ook heb ik bij PWA voor het eerst gewerkt met `node.js` en daarbij ook de packages `nodemon`,`express`, `ejs`, `dotenv`, `node-fetch`, `compression` en `gulp`. Allemaal voor het eerst, zelfs EJS!!
 
 </br>
 
 ---
 
 ## Browser Technologies
+Bij BT heb ik voor het eerst gewerkt vanuit progressive enhancement, waardoor ik ook voor het eerst een HTML-only navigatie heb gemaakt voor mijn applicatie. 
+
+</br>
+
+BT was soms redelijk mijn persoonlijke hel, vooral omdat localStorage niet helemaal deed wat ik wilde voor 80% van het project. Maar het werkt nu! Ook heb ik voor het eerst form validatie gedaan, en daarbij eentje die niet irritant rood wordt zodra je 1 letter typt, maar pas aangeeft of het goed of fout is zodra je uit het input field gaat.
+
+</br>
+
+Oh! En m'n database! Tijdens BT heb ik voor het eerst gewerkt met een database waar de user input naar werd opgeslagen.
+
+</br>
+
+Verder heb ik bij BT voor het eerst intensief mijn product getest in verschillende browsers.
 
 </br>
 
 ---
 
 ## Real-Time Web
+Een heel leuk, maar ook lastig vak. Vooral heel leuk als dingen werken zoals ik had bedacht - dat deed het niet zo vaak. Maar hallo, ik heb wel gewoon een spel gemaakt!!
+
+</br>
+
+Bij RTW heb ik een spel gemaakt, *_Artist Guesser_*, waarbij de gebruikers 'inloggen' met hun nickname en tegen elkaar kunnen spelen in het raden van kunstwerken van het Rijksmuseum. Ik heb hierbij voor het eerst gewerkt met real-time events en een data lifecycle diagram gemaakt.
+
+</br>
+
+Om alles werkend te krijgen heb ik gewerkt met de npm package `socket.io` en hiermee een chat opgesteld waarin de gebruiker het kunstwerk kunnen raden.
 
 </br>
 
 ---
 
 ## Human Centred Design
+Dit vak was samen met CSSttR absoluut mijn favoriete vak - iets tailormade maken voor een écht mens.. !!! 
 
 </br>
 
+Ik heb bij dit vak gewerkt met JavaScript speechSynthesis om zo de screenreader 2.0 te maken voor Roger Ravelli, die blind aan het worden is door zijn progressieve oogaandoening. 
+
+</br>
+
+Ik moest tijdens dit project ervoor zorgen dat alles dat op het scherm te zien is er puur is als ondersteuning en compleet weg zou moeten kunnen vallen, terwijl het product nog geheel bruikbaar blijft. Ik vond dit in het begin heel lastig, omdat ik zo visueel ben ingesteld, maar toen ik er eenmaal lekker in zat ging het ontzettend goed!
+
 ---
 
-## Meesterproef
