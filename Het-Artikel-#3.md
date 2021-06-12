@@ -15,9 +15,6 @@ Below you can see how macular degeneration manifests itself for Roger.
 
 ![macula_roger](https://user-images.githubusercontent.com/57795294/121774247-d46c0200-cb81-11eb-9a97-31f68248a8a5.png)
 
-In Roger's own words:
-> ‘I see the general shape of the church, but not the bells'
-
 </br>
 
 ---
@@ -37,6 +34,23 @@ His struggle with the screen reader caught my attention more and more every week
 </br>
 
 ---
+
+</br>
+
+## 💡 The solution
+There isn't one clear solution that suits all blind people at the moment. There are different types of screenreader, but none work perfectly just yet.  
+
+</br>
+
+My solution is tailormade to fit Roger's needs:
+
+- Because Roger can't see very well or very much anymore, he relies quitely heavily on text being read to him.  
+- Roger doesn't use his mouse that often, and would like to not have to use it at all anymore in the near future. Instead, he uses his keyboard to navigate through websites.  
+- Roger also loves dark modes, because anything on a white or light background is too bright and hurts his eyes. 
+- Because Roger can still see something with his left eye, it's great if all content is on the left side of the screen. This way he can fully focus on the left.
+
+</br>
+
 ## ⛔ Ignoring Conventions
 During the progress of making this screen reader 2.0, I absolutely ignored all the rules that we know about contrasting colours, font sizes, placement on screens - everything!
 
@@ -60,10 +74,6 @@ To navigate smoothly through a regular page, the use of a mouse is almost necess
 
 ---
 
-<!-- Live Link -->
-## :globe_with_meridians: Live Link
-
 [My final product can be found here](https://lisaoude.github.io/human-centered-design-2021/overzicht)
-
 
 ---
