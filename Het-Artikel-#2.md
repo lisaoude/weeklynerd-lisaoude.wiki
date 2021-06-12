@@ -1,13 +1,13 @@
-# z-index and CSS variables
+# 🥇 Z-index and CSS variables
 
-## What even IS z-index?
+## 😵 What even IS z-index?
 Z-index is a nice trick to place an element above or below another element on the page. It tells an element on what layer on the page they should 'live'. An element with a z-index of 3 will therefore be placed 'on top' of an element with a z-index of 2 or lower. Z-index is commonly used in folded-out hamburger menus and navigation bar.
 
 </br>
 
 ---
 
-## The z-index hell
+## 🔥 The z-index hell
 ![z-index](https://user-images.githubusercontent.com/57795294/121777476-94f9e180-cb92-11eb-984f-ab668320297c.png)
 
 Eventhough z-index is widely used by many developers, it also causes a lot of problems for these developers.  
@@ -22,7 +22,7 @@ The _actual_ fix? CSS variables.
 
 ---
 
-## Using CSS variables for z-index
+## 💯 Using CSS variables for z-index
 Most developers know some CSS, and most of those developers have probably already worked with CSS variables in their projects. I'll give you a quick explanation. CSS variables are custom properties you create in your CSS. They are great for keeping code dry, clean and organized. These custom properties can be used for widths, heights, font sizes, background gradients - anything really. I almost always use custom properties for my colors, like below.
 
 ```css
@@ -49,7 +49,7 @@ Back to the z-indexes, because custom properties are great for this too. Custom 
 
 ---
 
-## Cool. But how?
+## 😎 Cool. But how?
 The code below shows how you can create an easy solution for your personal z-index hell. By using this method, it's easier to keep your code dry, clean and organized. Adjustments to you z-indexes is also so much easier now, because they're all living in the same place in your code. 
 
 </br>
