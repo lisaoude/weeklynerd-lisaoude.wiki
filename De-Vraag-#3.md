@@ -21,6 +21,8 @@ Last but not least: bij WAFS heb ik voor het eerst een echte `README.md` geschre
 
 </br>
 
+---
+
 ## CSS to the Rescue
 Dit vak was echt mijn redder in nood om te hebben naast WAFS (wow letterlijk CSS to the Rescue, zo leuk jongens). Alle JavaScript bij WAFS kon ik heerlijk vergeten en achter me laten als ik ging _CSSen_ voor CSS to the Rescue. 
 
@@ -38,21 +40,31 @@ Oh, en niet te vergeten: custom properties! Ook nog nooit mee gewerkt voor dit v
 
 </br>
 
+---
+
 ## Progressive Web App
 Ik heb tijdens PWA voor het eerst geleerd dat er zoiets bestond als een server - jaja, ho even: ik wist wel dat servers een ding waren, maar wat voor ding geen idee. Gewoon een vaag concept dat bestond en ik verder lekker niks mee te maken had. Maar je kunt dus zelf code schrijven die dan op je eigen server draait?? Heel heftig, geen idee van gehad.
 
 </br>
 
+---
+
 ## Browser Technologies
 
 </br>
+
+---
 
 ## Real-Time Web
 
 </br>
 
+---
+
 ## Human Centred Design
 
 </br>
+
+---
 
 ## Meesterproef
