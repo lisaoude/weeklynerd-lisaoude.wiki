@@ -4,7 +4,7 @@
 
 ---
 
-## 🔵 Web App From Scratch
+## 🔧 Web App From Scratch
 Het allereerste van van de minor, en wat had ik direct een spijt waar ik aan begonnen was. Voor m'n gevoel wist iedereen precies wat hij aan het doen was, terwijl ik het al zwaar had met het ophalen van gifjes uit een API. Ik vond WAFS een werkelijk drama - niet zo zeer om het vak zelf, maar omdat ik het echt zwaar had met weer in de code te komen na een langere tijd geen regel code te hebben getypt.  
 
 </br>
